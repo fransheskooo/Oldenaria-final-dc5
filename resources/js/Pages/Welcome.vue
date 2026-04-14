@@ -12,6 +12,8 @@
                     <div class="flex flex-wrap gap-3">
                         <Link href="/rooms" class="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-yellow-500 to-amber-600 px-6 py-3 text-sm font-semibold text-white transition hover:from-yellow-600 hover:to-amber-700 shadow-lg shadow-yellow-500/25">Browse Rooms</Link>
                         <Link href="/reservations" class="inline-flex items-center justify-center rounded-full border border-amber-500/30 bg-amber-500/10 px-6 py-3 text-sm font-semibold text-amber-200 transition hover:bg-amber-500/20 hover:border-amber-400/50">View Reservations</Link>
+                        <Link href="/register" class="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-yellow-500 to-amber-600 px-6 py-3 text-sm font-semibold text-white transition hover:from-yellow-600 hover:to-amber-700 shadow-lg shadow-yellow-500/25">Register</Link>
+                        <Link href="/login" class="inline-flex items-center justify-center rounded-full border border-white/30 bg-white/5 px-6 py-3 text-sm font-semibold text-slate-200 transition hover:border-white/50 hover:bg-white/10">Login</Link>
                     </div>
                 </div>
                 <div class="rounded-[1.75rem] border border-white/10 bg-white/5 p-8 shadow-xl backdrop-blur-xl">
